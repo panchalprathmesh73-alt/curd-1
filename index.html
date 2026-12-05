@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Transport Management System</title>
+
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <div class="container mt-5">
+
+        <h2 class="text-center text-primary mb-4">
+            Transport Management System
+        </h2>
+
+        <!-- TRANSPORT FORM -->
+
+        <div class="card shadow">
+
+            <div class="card-header bg-primary text-white">
+                <h4 class="mb-0">Transport Details</h4>
+            </div>
+
+            <div class="card-body">
+
+                <form id="transportForm">
+
+                    <div class="form-row">
+
+                        <div class="form-group col-md-6">
+                            <label>Vehicle Name</label>
+                            <input type="text" id="vname"
+                                class="form-control"
+                                placeholder="Enter vehicle name"
+                                required>
+                        </div>
+
+                        <div class="form-group col-md-6">
+                            <label>Vehicle Number</label>
+                            <input type="text" id="vnumber"
+                                class="form-control"
+                                placeholder="Enter vehicle number"
+                                required>
+                        </div>
+
+                        <div class="form-group col-md-6">
+                            <label>Vehicle Type</label>
+                            <select id="vtype" class="form-control" required>
+                                <option value="">Choose Vehicle Type</option>
+                                <option value="Bus">Bus</option>
+                                <option value="Truck">Truck</option>
+                                <option value="Car">Car</option>
+                                <option value="Van">Van</option>
+                                <option value="Auto">Auto</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group col-md-6">
+                            <label>Driver Name</label>
+                            <input type="text" id="dname"
+                                class="form-control"
+                                placeholder="Enter driver name"
+                                required>
+                        </div>
+
+                        <div class="form-group col-md-6">
+                            <label>Contact Number</label>
+                            <input type="tel" id="contact"
+                                class="form-control"
+                                placeholder="Enter contact number"
+                                pattern="[0-9]{10}"
+                                required>
+                        </div>
+
+                        <div class="form-group col-md-6">
+                            <label>Source</label>
+                            <input type="text" id="source"
+                                class="form-control"
+                                placeholder="Enter source"
+                                required>
+                        </div>
+
+                        <div class="form-group col-md-6">
+                            <label>Destination</label>
+                            <input type="text" id="destination"
+                                class="form-control"
+                                placeholder="Enter destination"
+                                required>
+                        </div>
+
+                        <div class="form-group col-md-6">
+                            <label>Journey Date</label>
+                            <input type="date" id="jdate"
+                                class="form-control"
+                                required>
+                        </div>
+
+                    </div>
+
+                    <button type="submit" id="submitbtn"
+                        class="btn btn-primary btn-block">
+                        + Add Transport
+                    </button>
+
+                    <button type="button" id="updatebtn"
+                        class="btn btn-success btn-block d-none">
+                        Update Transport
+                    </button>
+
+                </form>
+
+            </div>
+        </div>
+
+
+        <!-- TRANSPORT TABLE -->
+
+        <div class="card shadow mt-5">
+
+            <div class="card-header bg-dark text-white">
+                <h4 class="mb-0">Transport List</h4>
+            </div>
+
+            <div class="card-body">
+
+                <div class="table-responsive">
+
+                    <table class="table table-bordered table-hover">
+
+                        <thead class="thead-dark">
+
+                            <tr>
+                                <th>Sr.No</th>
+                                <th>ID</th>
+                                <th>Vehicle Name</th>
+                                <th>Vehicle Number</th>
+                                <th>Vehicle Type</th>
+                                <th>Driver Name</th>
+                                <th>Contact</th>
+                                <th>Source</th>
+                                <th>Destination</th>
+                                <th>Journey Date</th>
+                                <th>Action</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="transport"></tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="assets/js/app.js"></script>
+
+</body>
+</html>
